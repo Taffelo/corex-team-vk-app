@@ -1,0 +1,121 @@
+:root {
+  color-scheme: light dark;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--vkui--color_background);
+}
+
+body {
+  font-family: var(--vkui--font_family_base);
+}
+
+/* Hero block styled to mirror VK Testers top section */
+.corex-hero {
+  background: var(--vkui--color_accent_blue);
+  color: #fff;
+  padding: 20px 16px 36px;
+  text-align: center;
+}
+
+.corex-hero__icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(2px);
+}
+
+.corex-hero__title {
+  margin: 0;
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.corex-hero__subtitle {
+  margin: 8px auto 0;
+  max-width: 320px;
+  font-size: 14px;
+  line-height: 19px;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+/* Overlapping content sheet like VK Testers */
+.corex-sheet {
+  margin-top: -20px;
+  border-radius: 16px 16px 0 0;
+  background: var(--vkui--color_background_content);
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+
+/* Test screen helpers */
+.corex-progress-wrap {
+  background: var(--vkui--color_background_content);
+}
+
+.corex-question-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 16px 8px;
+}
+
+.corex-question-meta__counter {
+  color: var(--vkui--color_accent_blue);
+  text-transform: uppercase;
+}
+
+.corex-question-meta__category {
+  color: var(--vkui--color_text_secondary);
+  text-transform: uppercase;
+  text-align: right;
+}
+
+.corex-question-title {
+  padding: 0 16px 16px;
+  color: var(--vkui--color_text_primary);
+}
+
+.corex-answer-wrap {
+  padding: 8px 0 100px;
+}
+
+.corex-answer-note {
+  padding: 8px 16px 0;
+  color: var(--vkui--color_text_secondary);
+}
+
+.corex-bottom-safe {
+  padding: 12px 16px calc(12px + var(--vkui_internal--safe_area_inset_bottom));
+  background: var(--vkui--color_background_content);
+}
+
+.corex-status-details {
+  padding-bottom: 12px;
+}
+
+/* Keeps 2x VK PNG emoji crisp inside large VKUI placeholders. */
+.corex-emoji-badge {
+  display: inline-flex;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  background: var(--vkui--color_accent_blue);
+}
+
